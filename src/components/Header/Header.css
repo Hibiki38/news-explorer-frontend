@@ -1,0 +1,12 @@
+.header {
+  background-color: #1f2933;
+  width: 100%; /* full width */
+  padding: 20px 0; /* more space top & bottom */
+  text-align: center;
+}
+
+.header__title {
+  color: white;
+  font-size: 28px;
+  margin: 0;
+}
