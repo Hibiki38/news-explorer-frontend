@@ -12,6 +12,8 @@ import RegisterModal from "../RegisterModal/RegisterModal";
 
 import Preloader from "../Preloader/Preloader";
 
+import heroImage from "../../images/main-image.jpg";
+
 import "./App.css";
 
 function App() {
@@ -48,20 +50,21 @@ function App() {
         />
       )}
 
-      {/* Header */}
-      <Header
-        onLoginClick={() => setActiveModal("signin")}
-        isLoggedIn={isLoggedIn}
-      />
+      {/* HERO WRAPPER */}
+      <div className="hero" style={{ backgroundImage: `url(${heroImage})` }}>
+        <Header
+          onLoginClick={() => setActiveModal("signin")}
+          isLoggedIn={isLoggedIn}
+        />
 
-      {/* Routes */}
-      <Routes>
-        <Route path="/" element={<Main setIsLoading={setIsLoading} />} />
+        <Routes>
+          <Route path="/" element={<Main setIsLoading={setIsLoading} />} />
 
-        {isLoggedIn && <Route path="/saved-news" element={<SavedNews />} />}
+          {isLoggedIn && <Route path="/saved-news" element={<SavedNews />} />}
 
-        <Route path="/about" element={<About />} />
-      </Routes>
+          <Route path="/about" element={<About />} />
+        </Routes>
+      </div>
 
       <Footer />
     </div>

@@ -7,9 +7,11 @@ function Header({ onLoginClick, isLoggedIn }) {
     <header className="header">
       <div className="page__container">
         <h1>News Explorer</h1>
-        <Navigation isLoggedIn={isLoggedIn} />
-        <div className="header__buttons">
-          {!isLoggedIn && <button onClick={onLoginClick}>Sign In</button>}
+        <div className="header__btn-container">
+          <Navigation isLoggedIn={isLoggedIn} />
+          <div className="header__buttons">
+            {!isLoggedIn && <button onClick={onLoginClick}>Sign In</button>}
+          </div>
         </div>
       </div>
     </header>

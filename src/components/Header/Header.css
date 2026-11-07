@@ -1,12 +1,47 @@
 .header {
-  background-color: #1f2933;
-  width: 100%; /* full width */
-  padding: 20px 0; /* more space top & bottom */
-  text-align: center;
+  width: 100%;
+  height: 80px; /* your exact Figma height */
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  background: transparent;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  position: relative;
+  z-index: 2;
 }
 
-.header__title {
-  color: white;
-  font-size: 28px;
+.page__container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 104px; /* 104px left + right spacing */
+  box-sizing: border-box;
+}
+
+.header h1 {
+  font-size: 24px; /* adjust if your Figma uses a different size */
+  font-weight: 700;
   margin: 0;
+}
+
+.header__btn-container {
+  display: flex;
+  align-items: center;
+  gap: 42px; /* gap between Navigation and Sign In */
+}
+
+.header__buttons button {
+  padding: 10px 20px;
+  background: #1a73e8; /* replace with your Figma color */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.header__buttons button:hover {
+  background: #1669c1; /* darker shade for hover effect */
 }
